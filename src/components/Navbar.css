@@ -1,0 +1,84 @@
+/* NAVBAR CONTAINER */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 40px;
+background:white;
+box-shadow:0 4px 20px rgba(0,0,0,0.07);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+/* LOGO */
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#6366f1;
+cursor:pointer;
+transition:0.3s;
+}
+
+.logo:hover{
+transform:scale(1.05);
+}
+
+/* MENU RIGHT SIDE */
+
+.menu{
+display:flex;
+align-items:center;
+}
+
+/* MENU LINKS */
+
+.menu a{
+margin-left:30px;
+text-decoration:none;
+color:#444;
+font-size:16px;
+font-weight:500;
+position:relative;
+transition:all 0.3s ease;
+padding-bottom:4px;
+}
+
+/* HOVER EFFECT */
+
+.menu a:hover{
+color:#6366f1;
+transform:translateY(-2px);
+}
+
+/* HOVER UNDERLINE */
+
+.menu a::after{
+content:'';
+position:absolute;
+left:0;
+bottom:-6px;
+width:0%;
+height:2px;
+background:#6366f1;
+transition:0.3s;
+}
+
+.menu a:hover::after{
+width:100%;
+}
+
+/* ACTIVE PAGE STYLE */
+
+.menu a.active{
+color:#6366f1;
+font-weight:600;
+}
+
+/* ACTIVE PAGE UNDERLINE */
+
+.menu a.active::after{
+width:100%;
+}
